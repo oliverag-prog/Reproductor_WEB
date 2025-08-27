@@ -1,0 +1,90 @@
+body {
+  background-image: linear-gradient(to right, #8AFF9C, #DFB8FF, #8AC6FF);
+  background-size: 400% 400%;
+  animation: moverDegradado 10s ease-in-out infinite;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+@keyframes moverDegradado {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.content{
+    background-color: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 3vw;
+    border-radius: 1vw;
+    box-shadow: 0 0 5vw rgba(0, 0, 0, 0.5);
+    text-align: center;
+    width: 80vw;
+    max-width: 500px;
+}
+audio{
+width: 100%;
+margin-top: 2vh;
+}
+
+#fileInput{
+width: 100%;
+margin-top: 2vh;
+display:block;
+}
+
+.controls button {
+  background: linear-gradient(135deg, #000000, #333333);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1.2vw;
+  cursor: pointer;
+  margin: 0 1vw;
+  border-radius: 8px;
+}
+.controls button:hover {
+  background: linear-gradient(135deg, #444, #000);
+  color: #fff;
+  transform: scale(1.05);
+}
+
+#playlist{
+  list-style: none;
+  padding: 0;
+  margin-top: 2vh;
+  max-height: 30vh;
+  overflow-y: auto;
+  text-align: left;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: inset 0 2px 6px rgba(0,0,0,0.2);
+}
+
+#playlist li{
+  background: linear-gradient(135deg, #8AFF9C, #8AC6FF);
+  padding: 1vh 2vw;
+  margin-bottom: 1vh;
+  border-radius: 0.5vh;
+  cursor: pointer;
+  color: #222;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+#playlist li:active{
+  background: linear-gradient(135deg, #DFB8FF, #8AFF9C);
+  color: #000;
+  transform: scale(1.02);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+#playlist li:hover{
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+}
+
